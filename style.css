@@ -1,0 +1,56 @@
+.nav {
+  display: flex;
+  align-self: start;
+  background-color: rgba(199, 68, 68, 0.373);
+  justify-content: space-between;
+  margin-left: 10px;
+}
+
+body {
+  background-image: url(./img/tavern3.png);
+  color: beige;
+  background-repeat: no-repeat, repeat;
+  background-size: cover;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+p {
+  margin: 2px;
+}
+
+.infodiv {
+  display: flex;
+  padding: 10px;
+}
+
+.special {
+  display: flex;
+  padding: 10px;
+}
+
+.brew {
+  display: flex;
+  flex-direction: row;
+}
+
+section {
+  border: solid;
+  border-radius: 1%;
+  border-color: brown;
+  margin: 10px;
+  background-color: rgba(199, 68, 68, 0.373);
+}
+
+#contact {
+  background-image: url(./img/stickers-old-parchment-paper-letter-background.jpg.jpg);
+}
+img {
+  max-height: 300px;
+}
